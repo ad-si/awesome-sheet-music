@@ -41,7 +41,8 @@ A curated list of awesome tools to create, edit and display sheet music.
 - [mei-friend] - Browser-based editor for music encodings.
 - [MuseScore] - Create, play and print sheet music.
 - [opusmodus] \(commercial\) - Software for music composition.
-- [ScoreTail] - Browser-based notation editor with real-time collaboration.
+- [ScoreTail] \(commercial\) - Browser-based notation editor
+  with real-time collaboration.
 - [sibelius] \(commercial\) - Create and share scores.
 - [Unison] \(commercial\) - Create sheet music by describing it with simple words.
 

@@ -210,6 +210,7 @@ A curated list of awesome tools to create, edit and display sheet music.
 - [playgroundsessions] \(commercial\) - Learn how to play the piano with
   interactive lessons featuring your favorite songs.
 - [react-piano] - Interactive piano keyboard for React.
+- [Real Sight Reader] - Free browser-based sight-reading practice on real piano sheet music with MIDI keyboard support.
 - [Soundslice] \(commercial\) -
     Browse and create sheet music/tab synced with audio/video performances.
 - [synthesiagame] \(commercial\) - Learn how to play the piano
@@ -243,6 +244,7 @@ A curated list of awesome tools to create, edit and display sheet music.
 [Pianu]: https://opensheetmusicdisplay.org/showcase-pianu-com/
 [playgroundsessions]: https://www.playgroundsessions.com/
 [react-piano]: https://www.kevinqi.com/react-piano/
+[Real Sight Reader]: https://realsightreader.com
 [Soundslice]: https://www.soundslice.com
 [synthesiagame]: https://synthesiagame.com
 [TimeWarp Technologies]: https://timewarptech.com

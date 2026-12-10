@@ -193,6 +193,7 @@ A curated list of awesome tools to create, edit and display sheet music.
 - [Fret Monster] - Fingering charts app for Guitar, Ukulele, Bass, and Mandolin.
 - [Guitar Dashboard] - An interactive music theory dashboard for guitarists.
 - [hacklily] - Online [LilyPond] based sheet music editor.
+- [Paper Generator] - Free printable blank sheet music and staff paper PDF generator with customizable stave spacing.
 - [JotChord] - Text-based online editor for making Nashville Number System style song charts as PDFs.
 - [La Partition Numerique] -
     French speaking site dedicated to the future of musical scores.
@@ -357,3 +358,5 @@ A curated list of awesome tools to create, edit and display sheet music.
 [MusicScoring]: https://github.com/xwsxethan/MusicScoring
 [Notation and Thought]: https://github.com/kai-qu/notation
 [OMR Research]: https://github.com/OMR-Research
+
+[Paper Generator]: https://paper-generator.com/

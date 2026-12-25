@@ -54,7 +54,7 @@ A curated list of awesome tools to create, edit and display sheet music.
 [opusmodus]: https://opusmodus.com/
 [sibelius]: https://www.avid.com/sibelius
 [dorico]: https://www.steinberg.net/dorico/
-[Unison]: https://unisonofficial.com/html/about.html
+[Unison]: https://unisonofficial.com
 
 
 ## Archives
@@ -90,7 +90,7 @@ A curated list of awesome tools to create, edit and display sheet music.
 [mutopia]: https://www.mutopiaproject.org/
 [mutopia-gh]: https://github.com/MutopiaProject/MutopiaProject
 [NinSheetMusic]: https://www.ninsheetmusic.org
-[openbook]: https://github.com/veltzer/openbook
+[openbook]: https://github.com/veltzer/book-openbook
 
 
 ## Software Libraries
